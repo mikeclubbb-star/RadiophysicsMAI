@@ -13,7 +13,6 @@ def main():
     diameter, f_min, f_max = reader.read(folder / "task_rcs_02.txt", 18)
 
     sphere = Sphere(diameter)
-    # 1500 точек с учётом обеих границ. Шаг равен 10 МГц.
     frequencies = np.linspace(f_min, f_max, 1500)
     wavelengths, rcs_values = sphere.calculate(frequencies)
 
